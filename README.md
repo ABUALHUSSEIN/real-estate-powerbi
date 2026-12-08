@@ -4,6 +4,7 @@ This Power BI project explores rental property data across 24 cities in Saudi Ar
 ## 📸 Dashboard Preview
 
 ![Real Estate Dashboard](https://raw.githubusercontent.com/ABUALHUSSEIN/real-estate/refs/heads/main/Real-estate.png)
+![Real Estate Dashboard](https://raw.githubusercontent.com/ABUALHUSSEIN/real-estate-powerbi/refs/heads/main/Real-estate.png)
 
 ## 📌 Key Insights
 The dashboard provides visual and analytical answers to questions such as:
